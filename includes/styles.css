@@ -1,0 +1,40 @@
+/* NAVBAR */
+/* ****** */
+.navbar {
+    border-right: 1px solid black; 
+    padding-right: .5em;
+}
+.navbar label{display: grid; }
+.navbar *{
+    padding-bottom: .5em;
+    padding-top:.5em;
+    border: 1px solid black;
+    text-align:center;
+    font-size: 100%;
+}
+.navbar_dropdown {display: none;}
+
+.navbar_label{
+    font-size: 1em;
+    font-weight:bold;
+}
+.navbar_label>input{display:none;} 
+/* To-do: Change it to left and down arrows for uncheecked and checked*/
+.navbar_label:has(input:checked)+.navbar_dropdown{display: block;}
+.navbar_label:has(input:checked)+.navbar_dropdown>:not(.navbar_dropdown){display: grid;}
+
+/* MAIN */
+/********/
+div.container{
+    display:grid;
+    background:blue;
+    grid-template-columns: 20% 80%;
+}
+
+div.container > div{
+    background:white;
+    padding-left:.5em;
+}
+
+.content{}
+
